@@ -2,6 +2,8 @@
 
 > The Little Manual of API Design By Jasmin Blanchette
 
+- [[PDF]  Jasmin Blanchette 2008 - The Little Manual of API Design](https://www.cs.vu.nl/~jbe248/api-design.pdf)
+
 
 ## Licenses
 
